@@ -1,0 +1,12 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Keep release ZIPs local for optional GitHub Release upload.
+# They are attached to Releases, not committed into the source repository.
+release-assets/*.zip

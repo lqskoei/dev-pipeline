@@ -1,0 +1,11 @@
+# Dev Pipeline V1.0.0 (English Edition)
+
+Use `/dev-pipeline --feature <feature request>` for feature development.
+
+Use `/dev-pipeline --debug <problem description>` for Bug investigation and repair.
+
+In Debug Mode, investigate evidence and analyze the root cause before the Main Agent reviews the fix plan and asks the User for an explicit repair decision. After the fix, ask the User before starting verification. The final handling summary must remain open until the User explicitly confirms closure.
+
+Store workflow artifacts under `docs/ai-workflow/<task-id>/`.
+
+Check `git status` before editing and preserve existing user changes. Never report tests, builds, or flashing as successful unless they were actually performed. Do not merge, push, deploy, or release without explicit User authorization.
