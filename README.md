@@ -109,14 +109,3 @@ All agents use `model: inherit` by default. You can change model settings per ag
 ## Version
 
 **V1.0.0** — Unified bilingual release. The Chinese and English packages are language variants of the same release, not separate feature versions.
-
-
-## 一键上传到 GitHub
-
-本发行包附带 Windows 和 macOS/Linux 上传脚本：
-
-- Windows：双击 `一键上传到GitHub.bat`
-- macOS：双击 `一键上传到GitHub.command`
-- Linux：运行 `bash upload-to-github.sh`
-
-详细步骤见 [`GITHUB_PUBLISH.md`](GITHUB_PUBLISH.md)。请先在 GitHub 创建一个空仓库。
